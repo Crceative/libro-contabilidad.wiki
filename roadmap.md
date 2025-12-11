@@ -5,7 +5,6 @@
 - [ ] Función "Abrir libro" con encabezado destacado
 - [x] Exportar a xml por libro
 - [x] Gráficos mejorados (Chart.js)
-- [x] Accesos con cuenta gmail o de la pagina.
 
 ## v0.6 (Mejoras avanzadas)
 - [x] Usuarios y autenticación (Firebase)
