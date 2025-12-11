@@ -19,4 +19,4 @@
 - [ ] Asesor financiero con IA
 - [ ] Reportes automáticos
 
-[Pagina principal](url)
+[Pagina principal](https://github.com/Crceative/libro-contabilidad/wiki/Libro-de-Contabilidad-PWA-%E2%80%90-Documentaci%C3%B3n#-libro-de-contabilidad-v04)
