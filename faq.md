@@ -19,4 +19,4 @@ Mis Libros → Tarjeta del libro → Botón 🗑️ → Confirmar.
 **¿Se pierden datos si borro la app?**
 Sí (en móvil). Descarga tus datos como CSV antes de desinstalar.
 
-[Pagina principal](url)
+[Pagina principal](https://github.com/Crceative/libro-contabilidad/wiki/Libro-de-Contabilidad-PWA-%E2%80%90-Documentaci%C3%B3n#-libro-de-contabilidad-v04)
