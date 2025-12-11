@@ -1,4 +1,4 @@
-# 📖 Guía de usuario     [Home]()
+# 📖 Guía de usuario    
 
 ## Crear un libro
 
@@ -33,3 +33,5 @@
 2. Ingresa el monto máximo para gastar hoy
 3. La barra te muestra cuánto has gastado
 4. ⚠️ Alerta si lo superas
+
+[Pagina principal](https://github.com/Crceative/libro-contabilidad/wiki/Libro-de-Contabilidad-PWA-%E2%80%90-Documentaci%C3%B3n#-libro-de-contabilidad-v04)
